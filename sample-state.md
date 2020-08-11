@@ -1,4 +1,4 @@
-```javascript...```
+```javascript
 {
   entities: {
     workouts: {
@@ -53,3 +53,4 @@
     workoutForm: ["Workout type cannot be blank"],
   },
   session: { currentUserId: 25 }
+```
