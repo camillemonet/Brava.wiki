@@ -12,6 +12,10 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
 ## `routes`
 
 | column name | data type | details |
@@ -22,6 +26,9 @@
 | user_id | integer | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+* `user_id` references `users`
+* index on `user_id`
 
 ## `workouts`
 
@@ -34,3 +41,8 @@
 | user_id | integer | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+* `user_id` references `users`
+* `route_id` references `routes`
+* index on `user_id, unique: true`
+* index on `route_id, unique: true`
