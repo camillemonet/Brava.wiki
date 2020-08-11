@@ -1,5 +1,7 @@
 # MVP List
 
+Brava, a Strava clone, is a physical training application for tracking human exercise (e.g. running, bicycling, etc.) that also incorporates social media features such as being able to share routes with friends.
+
 ### 1. Hosting on Heroku (08/17/2020, 1 day)
 
 ### 2. New account creation, login, and guest/demo login (08/18/2020, 2 days)
