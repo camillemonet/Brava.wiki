@@ -12,11 +12,10 @@ Brava, a Strava clone, is a physical training application for tracking human exe
 ### 3. Routes (08/20/2020, 2 days)
 * Users can access a map centered at their location 
 * Users can place pins on the map to construct an exercise route 
-* Logged in users can save exercise routes that they construct
-* Logged in users can save exercise routes that their friends have constructed
+* Users are able to create, read, update, and delete routes
 
 ### 4. Workouts (08/24/2020, 2 days)
-* Users can save workout activities to their profile 
+* Users are able to create, read, update, and delete workouts
 * Users can specify the title, type, duration, and other details of their workouts
 * Users can save a route as a workout
 
