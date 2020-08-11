@@ -1,7 +1,5 @@
 # MVP List
 
-***
-
 ### 1. Hosting on Heroku (08/17/2020, 1 day)
 
 ### 2. New account creation, login, and guest/demo login (08/18/2020, 2 days)
