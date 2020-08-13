@@ -18,7 +18,7 @@ The following routes, defined in `App`, will render components in the `Main` com
 	* `SessionForm`
 * `/feed`
 	* `ProfileColumn`
-	* `WorkoutIndex`
+	* `WorkoutFeed`
 		* `WorkoutIndexItem`
 * `/users/:userId`
 	* `ProfileComponent`
