@@ -7,7 +7,12 @@
         type: "run",
         userId: 11,
         duration: 37,
-	routeId: 1
+	routeId: 1,
+        elevation: null,
+        title: "My favorite run",
+        description: "Short jog around campus",
+        runType: "outdoor",
+        dateCompleted: "08/14/20"
       },
       2: {
         id: 2,
@@ -15,6 +20,11 @@
         userId: 25,
         duration: 28,
 	routeId: 2
+        elevation: 663,
+        title: "Biking downtown",
+        description: "Biking into the city from my house",
+        runType: null,
+        dateCompleted: "07/24/20"
       }
     },
     routes: {
