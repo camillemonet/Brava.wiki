@@ -39,6 +39,11 @@
 | type | string | not null | 
 | route_id | integer | indexed |
 | user_id | integer | not null, indexed |
+| elevation | integer |  |
+| title | string | not null |
+| description | text |  |
+| run_type | string |  |
+| date_completed | datetime | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
