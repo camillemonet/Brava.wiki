@@ -19,7 +19,7 @@
         type: "cycle",
         userId: 25,
         duration: 28,
-	routeId: 2
+	routeId: 2,
         elevation: 663,
         title: "Biking downtown",
         description: "Biking into the city from my house",
