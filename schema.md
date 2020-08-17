@@ -61,5 +61,5 @@
 
 * `user_id` references `users`
 * `route_id` references `routes`
-* index on `user_id, unique: true`
-* index on `route_id, unique: true`
+* index on `user_id`
+* index on `route_id`
