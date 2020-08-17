@@ -21,7 +21,6 @@
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| location_points | array | not null |
 | total_distance | integer | not null |
 | user_id | integer | not null |
 | created_at | datetime | not null |
