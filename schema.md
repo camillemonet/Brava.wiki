@@ -30,6 +30,17 @@
 * `user_id` references `users`
 * index on `user_id`
 
+## `location_data`
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| latitude | decimal | not null |
+| longitude | decimal | not null |
+| route_id | integer | not null |
+| order | integer | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
 ## `workouts`
 
 | column name | data type | details |
