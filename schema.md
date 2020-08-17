@@ -35,10 +35,12 @@
 | id | integer | not null, primary key |
 | latitude | decimal | not null |
 | longitude | decimal | not null |
-| route_id | integer | not null |
+| route_id | integer | not null, indexed |
 | order | integer | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* 'route_id' references 'routes'
+* index on 'route_id'
 
 ## `workouts`
 
