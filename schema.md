@@ -29,7 +29,7 @@
 * `user_id` references `users`
 * index on `user_id`
 
-## `location_data`
+## `locations`
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
